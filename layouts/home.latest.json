@@ -1,0 +1,15 @@
+{{- /*
+  Machine-readable "newest public post" feed for https://trevan.net.
+  Contract: https://github.com/trevanzhang/trevandotnet/pull/5
+  Only the newest published post is exposed; drafts and future-dated pages are skipped.
+*/ -}}
+{{- $now := now -}}
+{{- $posts := where .Site.RegularPages "Section" "posts" -}}
+{{- $posts = where $posts "Draft" "eq" false -}}
+{{- $posts = where $posts "Date" "le" $now -}}
+{{- if $posts -}}
+{{- $latest := index ($posts.ByDate.Reverse) 0 -}}
+{{- dict "title" $latest.Title "url" $latest.Permalink "date" ($latest.Date.Format "2006-01-02") | jsonify (dict "indent" "  ") -}}
+{{- else -}}
+null
+{{- end -}}
