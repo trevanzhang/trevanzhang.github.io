@@ -6,10 +6,10 @@
 {{- $now := now -}}
 {{- $posts := where .Site.RegularPages "Section" "posts" -}}
 {{- $posts = where $posts "Draft" "eq" false -}}
-{{- $posts = where $posts "Date" "le" $now -}}
+{{- $posts = where $posts "PublishDate" "le" $now -}}
 {{- if $posts -}}
-{{- $latest := index ($posts.ByDate.Reverse) 0 -}}
-{{- dict "title" $latest.Title "url" $latest.Permalink "date" ($latest.Date.Format "2006-01-02") | jsonify (dict "indent" "  ") -}}
+{{- $latest := index ($posts.ByPublishDate.Reverse) 0 -}}
+{{- dict "title" $latest.Title "url" $latest.Permalink "date" ($latest.PublishDate.Format "2006-01-02") | jsonify (dict "indent" "  ") -}}
 {{- else -}}
 null
 {{- end -}}
