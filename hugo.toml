@@ -74,8 +74,14 @@ canonifyURLs = true
 [pagination]
   pagerSize = 10
 
+[outputFormats.Latest]
+  mediaType = 'application/json'
+  baseName = 'latest'
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ['HTML', 'RSS', 'JSON']
+  home = ['HTML', 'RSS', 'JSON', 'Latest']
   page = ['HTML']
   section = ['HTML', 'RSS']
 
