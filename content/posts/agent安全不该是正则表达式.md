@@ -1,6 +1,9 @@
 ---
 title: 'Agent 的安全，不该是正则表达式'
-cover: /images/agent-security-cover.jpeg
+cover:
+  image: /images/agent-security-cover.jpeg
+  relative: false
+  hidden: false
 date: 2026-07-21T00:00:00+08:00
 tags: [AI, Agent, 安全, OpenCode]
 ---

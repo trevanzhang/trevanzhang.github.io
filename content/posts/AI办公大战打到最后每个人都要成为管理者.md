@@ -3,7 +3,10 @@ title: 'AI办公大战打到最后，每个人都要成为管理者'
 date: 2026-08-26T18:00:00+08:00
 tags: [AI, 办公, Agent]
 categories: [AI]
-cover: /images/ai-office-manager-cover.jpeg
+cover:
+  image: /images/ai-office-manager-cover.jpeg
+  relative: false
+  hidden: false
 description: 'AI办公大战改变的不是写PPT的速度，而是工作的基本分配方式。过去公司把任务分配给人，未来人要把任务拆开再分配给AI。'
 ---
 

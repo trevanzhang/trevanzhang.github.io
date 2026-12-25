@@ -2,7 +2,10 @@
 title: "一个被官方退役的模型，靠什么活过了换代季"
 date: 2026-12-11T10:44:00+08:00
 draft: false
-cover: /images/open-weight-model-lifespan-cover.jpg
+cover:
+  image: /images/open-weight-model-lifespan-cover.jpg
+  relative: false
+  hidden: false
 categories: ["AI"]
 tags: ["开源模型", "OpenRouter", "DeepSeek", "模型迭代"]
 ---

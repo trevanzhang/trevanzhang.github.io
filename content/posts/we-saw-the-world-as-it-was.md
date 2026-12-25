@@ -2,7 +2,10 @@
 title: 我们这代人，见过世界原本的样子
 date: 2026-12-08T14:15:00+08:00
 draft: false
-cover: /images/we-saw-the-world-cover.jpg
+cover:
+  image: /images/we-saw-the-world-cover.jpg
+  relative: false
+  hidden: false
 categories: ["随笔"]
 tags: ["AI", "怀旧", "Windows XP", "疑犯追踪"]
 ---

@@ -3,7 +3,10 @@ title: '当 tmux 遇上 AI Agent'
 date: 2026-07-24T09:00:00+08:00
 tags: [AI, Agent, tmux, Orca]
 categories: [技术]
-cover: /images/orca-cover.jpg
+cover:
+  image: /images/orca-cover.jpg
+  relative: false
+  hidden: false
 description: 'Orca 就是 AI Agent 时代的 tmux——多路复用终端会话变成了多路复用 AI Agent。'
 ---
 

@@ -2,7 +2,10 @@
 title: "给最强模型加流程，为什么它反而更笨更贵"
 date: 2026-12-16T11:02:00+08:00
 draft: false
-cover: /images/superpowers-skill-gates-cover.jpg
+cover:
+  image: /images/superpowers-skill-gates-cover.jpg
+  relative: false
+  hidden: false
 categories: ["AI"]
 tags: ["AI Agent", "Codex", "评测", "Superpowers"]
 ---

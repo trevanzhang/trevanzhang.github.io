@@ -3,7 +3,10 @@ title: 'AI办公大战的下一站：给自己组一个“数字投委会”'
 date: 2026-08-27T18:00:00+08:00
 tags: [AI, Agent, 办公]
 categories: [AI]
-cover: /images/ai-office-manager-cover.jpeg
+cover:
+  image: /images/ai-office-manager-cover.jpeg
+  relative: false
+  hidden: false
 description: '昨天说每个人都要成为管理者，今天用Hermes Bot Mode真的搭了一个七人投资委员会。AI也会开无效会议，真正稀缺的能力不是提问，而是编排。'
 ---
 

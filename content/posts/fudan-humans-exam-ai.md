@@ -1,6 +1,9 @@
 ---
 title: 'AI 出题考 AI，结果它作弊了'
-cover: /images/fudan-humans-exam-ai-cover.jpeg
+cover:
+  image: /images/fudan-humans-exam-ai-cover.jpeg
+  relative: false
+  hidden: false
 ---
 
 # AI 出题考 AI，结果它作弊了

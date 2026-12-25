@@ -1,6 +1,9 @@
 ---
 title: "别装错了！Superpowers 和 OMO 只该选一个"
-cover: /images/superpowers-vs-omo-cover.jpeg
+cover:
+  image: /images/superpowers-vs-omo-cover.jpeg
+  relative: false
+  hidden: false
 date: 2026-06-24
 tags: [AI编程, Agent, Superpowers, OMO, 工具选型, Claude Code]
 ---

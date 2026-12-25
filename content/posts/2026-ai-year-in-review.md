@@ -2,7 +2,10 @@
 title: "2026 玩了一年 AI，我说不出「泡沫」两个字"
 date: 2026-12-25T09:00:00+08:00
 draft: false
-cover: /images/2026-ai-year-in-review-cover.jpg
+cover:
+  image: /images/2026-ai-year-in-review-cover.jpg
+  relative: false
+  hidden: false
 categories: ["AI"]
 tags: ["AI", "年度总结", "2026"]
 ---

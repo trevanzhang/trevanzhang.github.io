@@ -2,7 +2,10 @@
 title: "AI 攻击工具不找零日，专对旧配置债「收保证金」"
 date: 2026-12-18T11:03:00+08:00
 draft: false
-cover: /images/ai-tech-debt-margin-call-cover.jpg
+cover:
+  image: /images/ai-tech-debt-margin-call-cover.jpg
+  relative: false
+  hidden: false
 categories: ["AI"]
 tags: ["AI Agent", "网络安全", "技术债", "安全"]
 ---

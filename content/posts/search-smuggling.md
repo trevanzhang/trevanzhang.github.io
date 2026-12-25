@@ -2,7 +2,10 @@
 title: "搜索走私：AI 想的和你不一样"
 date: 2026-12-14T10:58:00+08:00
 draft: false
-cover: /images/search-smuggling-cover.jpg
+cover:
+  image: /images/search-smuggling-cover.jpg
+  relative: false
+  hidden: false
 categories: ["AI"]
 tags: ["AI Agent", "搜索", "模型评测", "幻觉"]
 ---

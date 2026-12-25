@@ -3,7 +3,10 @@ title: '当 Agent 卖 $120 一个月，我选择自己造'
 date: 2026-10-14T15:00:00+08:00
 tags: ['AI Agent', 'Hermes', '开源', '自托管', 'AgentFS']
 categories: ['AI 观察']
-cover: '/images/agent-build-my-own.png'
+cover:
+  image: /images/agent-build-my-own.png
+  relative: false
+  hidden: false
 summary: 'Meta 给 Muse 配上钥匙扣，Grok Bot 卖 $120 一座。我的 Agent 刚帮我发完第三篇文章，本月成本：一杯奶茶钱。八个开源组件的完整账单，加一套自己设计的 AgentFS。'
 ---
 

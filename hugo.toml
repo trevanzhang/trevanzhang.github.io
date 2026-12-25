@@ -1,78 +1,63 @@
 baseURL = 'https://aolaishuo.cc/'
-languageCode = 'zh-cn'
-title = '傲来说的博客'
-theme = 'LoveIt'
-relativeURLs = true
-canonifyURLs = true
-
-[params]
-  description = 'AI Agent、投资、技术思考'
-  avatar = '/images/avatar.png'
-  defaultTheme = 'auto'
-
-  [params.header.title]
-    name = '傲来说'
-
-  [params.app]
-    title = '傲来说'
-    name = '傲来说'
-
-  [params.author]
-    name = '傲来说'
-    link = 'https://trevanzhang.github.io/'
-    avatar = '/images/avatar.png'
-
-  [params.home]
-    enable = true
-    
-    [params.home.profile]
-      enable = true
-      gravatarEmail = ''
-      avatarURL = '/images/avatar.png'
-      title = '你好，我是傲来说 👋'
-      subtitle = 'AI Agent 开发者 | 投资爱好者 | 技术思考者'
-      typeWriter = ['爱折腾代码', '喜欢写东西', '关注 AI 前沿']
-      social = true
-
-    [params.home.posts]
-      enable = true
-      sort = 'date'
-      showAll = true
-
-  [params.social]
-    Github = 'trevanzhang'
-    Twitter = 'trevan'
-    email = 'trevanzhang@qq.com'
-
-  [params.page]
-    [params.page.socialIcons]
-      twitter = 'trevan'
-      github = 'trevanzhang'
-      email = 'trevanzhang@qq.com'
-
-[[menu.main]]
-  identifier = 'home'
-  name = '首页'
-  url = '/'
-  weight = 1
-  pre = '<i class="fas fa-home"></i>'
-
-[[menu.main]]
-  identifier = 'posts'
-  name = '归档'
-  url = '/posts/'
-  weight = 2
-  pre = '<i class="fas fa-archive"></i>'
-
-[[menu.main]]
-  identifier = 'tags'
-  name = '标签'
-  url = '/tags/'
-  weight = 3
-  pre = '<i class="fas fa-tags"></i>'
+locale = 'zh-cn'
+title = '傲来说'
+theme = 'PaperMod'
+defaultContentLanguage = 'zh'
+enableRobotsTXT = true
+enableEmoji = true
 
 [pagination]
   pagerSize = 10
+
+[params]
+  env = 'production'
+  description = 'AI Agent、投资、技术思考'
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowRssButtonInSectionTermList = true
+  ShowFullTextinRSS = true
+
+  [params.homeInfoParams]
+    Title = '你好，我是傲来说 👋'
+    Content = 'AI Agent 开发者 | 投资爱好者 | 技术思考者'
+
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/trevanzhang'
+  [[params.socialIcons]]
+    name = 'email'
+    url = 'mailto:trevanzhang@qq.com'
+  [[params.socialIcons]]
+    name = 'rss'
+    url = '/posts/index.xml'
+
+[menu]
+  [[menu.main]]
+    identifier = 'posts'
+    name = '文章'
+    url = 'posts/'
+    weight = 10
+  [[menu.main]]
+    identifier = 'tags'
+    name = '标签'
+    url = 'tags/'
+    weight = 20
+  [[menu.main]]
+    identifier = 'archives'
+    name = '归档'
+    url = 'archives/'
+    weight = 30
+  [[menu.main]]
+    identifier = 'search'
+    name = '搜索'
+    url = 'search/'
+    weight = 40
 
 [outputFormats.Latest]
   mediaType = 'application/json'

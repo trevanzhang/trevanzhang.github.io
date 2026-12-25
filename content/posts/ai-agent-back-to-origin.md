@@ -3,7 +3,10 @@ title: '兜兜转转，AI Agent 又回到了原点'
 date: 2026-09-30T12:00:00+08:00
 tags: ['AI', 'Agent', 'OpenClaw', 'Muse', 'Instinct']
 categories: ['技术']
-cover: '/images/ai-agent-back-to-origin.jpg'
+cover:
+  image: /images/ai-agent-back-to-origin.jpg
+  relative: false
+  hidden: false
 summary: '年初的 OpenClaw 定义了个人 Agent 的形态，年中的叙事漂流之后，Muse 和 Instinct 兜兜转转又回到了那个原点。'
 ---
 

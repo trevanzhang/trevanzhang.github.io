@@ -1,6 +1,9 @@
 ---
 title: Agent 框架的 USB 时刻
-cover: /images/agent-framework-usb-moment.jpeg
+cover:
+  image: /images/agent-framework-usb-moment.jpeg
+  relative: false
+  hidden: false
 ---
 
 # Agent 框架的 USB 时刻

@@ -3,7 +3,10 @@ title: '别只围观 DSH：一小时写出你的第一个 DeepSeek Harness 插�
 date: 2026-08-19T17:18:00+08:00
 tags: [AI, Agent, DeepSeek, 开源]
 categories: [技术]
-cover: /images/dsh-plugin-scaffold-cover.jpeg
+cover:
+  image: /images/dsh-plugin-scaffold-cover.jpeg
+  relative: false
+  hidden: false
 ---
 
 > 全文约1800字，阅读需5分钟

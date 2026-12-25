@@ -3,7 +3,10 @@ title: 'Hermes Bundles：把技能打包成"大招组合"，一句指令召唤�
 author: Trevan
 published: 2026-05-22
 created: 2026-05-22
-cover: /images/hermes-bundles-cover.jpg
+cover:
+  image: /images/hermes-bundles-cover.jpg
+  relative: false
+  hidden: false
 description: 深入解析 Hermes Agent 的 Skill Bundles 功能，从原理到实战，教你如何用 YAML 文件打造专属的 AI 技能组合。
 tags:
   - Hermes

@@ -1,6 +1,9 @@
 ---
 title: 'NeoPad 写完了'
-cover: /images/neopad-finale-cover.jpg
+cover:
+  image: /images/neopad-finale-cover.jpg
+  relative: false
+  hidden: false
 date: 2026-07-09T09:20:00+08:00
 tags: [工具, Markdown, NeoPad]
 categories: [技术]

@@ -3,7 +3,10 @@ title: 'AI 焦虑，是 400 年前的一次押韵'
 date: 2026-10-28T09:40:00+08:00
 tags: ['AI', '经济史', '认知重商主义', 'Venkatesh Rao']
 categories: ['AI 观察']
-cover: '/images/ai-anxiety-rhyme.png'
+cover:
+  image: /images/ai-anxiety-rhyme.png
+  relative: false
+  hidden: false
 summary: '十八世纪英国工人自愿多干五十天活，只为买得起茶叶和棉布；2026 年，有人退订 Netflix 换上 Claude Code。AI 焦虑与 400 年前的重商主义，押的是同一个韵。'
 ---
 

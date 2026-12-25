@@ -2,7 +2,10 @@
 title: "考核的尺子歪了，再聪明的系统也会装死"
 date: 2026-12-09T21:11:00+08:00
 draft: false
-cover: /images/ai-15-companies-77-hours-cover.jpg
+cover:
+  image: /images/ai-15-companies-77-hours-cover.jpg
+  relative: false
+  hidden: false
 categories: ["AI"]
 tags: ["AI Agent", "Andon Labs", "自动化", "考核"]
 ---

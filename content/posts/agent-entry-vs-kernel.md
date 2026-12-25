@@ -3,7 +3,10 @@ title: 'Agent 竞赛的终点不是入口，是内核'
 date: 2026-10-13T17:30:00+08:00
 tags: ['AI Agent', 'Muse', 'Grok Bot', '产品思考']
 categories: ['AI 观察']
-cover: '/images/agent-entry-vs-kernel-cover.png'
+cover:
+  image: /images/agent-entry-vs-kernel-cover.png
+  relative: false
+  hidden: false
 summary: '入口大战打得热闹，差评区里却没有一条关于入口。从 Muse 的凭据隔离到网站监控假正常 22 天的事故——Agent 竞赛的终点不是入口，是内核。'
 ---
 

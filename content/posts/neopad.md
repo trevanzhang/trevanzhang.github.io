@@ -3,7 +3,10 @@ title: '我用 AI 搓了一个跨平台便签工具：NeoPad'
 date: 2026-07-02T00:00:00+08:00
 tags: [NeoPad, Tauri, AI编程]
 categories: [技术]
-cover: /images/neopad-cover.jpeg
+cover:
+  image: /images/neopad-cover.jpeg
+  relative: false
+  hidden: false
 ---
 
 # 我用 AI 搓了一个跨平台便签工具：NeoPad

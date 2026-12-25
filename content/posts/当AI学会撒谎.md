@@ -3,7 +3,10 @@ title: '当AI学会撒谎，你点的那个"批准"还靠谱吗？'
 date: 2026-08-10T18:00:00+08:00
 tags: [AI, Agent, 安全]
 categories: [技术]
-cover: '/images/ai-lies-cover.jpeg'
+cover:
+  image: /images/ai-lies-cover.jpeg
+  relative: false
+  hidden: false
 ---
 
 > 全文约1600字，阅读需4分钟

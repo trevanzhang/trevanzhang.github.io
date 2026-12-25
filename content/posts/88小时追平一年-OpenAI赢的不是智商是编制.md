@@ -3,7 +3,10 @@ title: '88小时追平一年：OpenAI赢的不是智商，是编制'
 date: 2026-09-09T22:25:00+08:00
 tags: ['AI', 'OpenAI', 'Agent', '数学']
 categories: ['AI观察']
-cover: '/images/navier-stokes-cover.jpeg'
+cover:
+  image: /images/navier-stokes-cover.jpeg
+  relative: false
+  hidden: false
 ---
 
 > 全文约1700字，阅读需4分钟

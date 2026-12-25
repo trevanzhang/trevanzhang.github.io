@@ -2,7 +2,10 @@
 title: "开源界掀了桌子：新许可证只写了一个名字——Anthropic"
 date: 2026-12-21T14:00:00+08:00
 draft: false
-cover: /images/anthropic-mitnc-contract-cover.jpg
+cover:
+  image: /images/anthropic-mitnc-contract-cover.jpg
+  relative: false
+  hidden: false
 categories: ["AI"]
 tags: ["Anthropic", "开源", "许可证", "AI 治理"]
 ---

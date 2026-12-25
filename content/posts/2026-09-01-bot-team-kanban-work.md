@@ -3,7 +3,10 @@ title: 'Bot是团队，Kanban是工作：重新理解Hermes Agent的多智能体
 date: 2026-09-01T22:00:00+08:00
 tags: [AI, Agent, Hermes]
 categories: [AI]
-cover: /images/bot-kanban-cover.jpeg
+cover:
+  image: /images/bot-kanban-cover.jpeg
+  relative: false
+  hidden: false
 description: 'Bot Mode管理的是“谁在工作”，Kanban管理的是“工作怎样完成”。前者组织长期存在的角色，后者组织任务的流转与验收。'
 ---
 

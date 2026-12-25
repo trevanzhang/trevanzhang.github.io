@@ -3,7 +3,10 @@ title: 'NeoPad 又更新了：随手记，也能随手算'
 date: 2026-10-12T16:30:00+08:00
 tags: ['NeoPad', '效率工具', '金融计算', 'MCP']
 categories: ['工具']
-cover: '/images/neopad-update-cover-2026-10-12.png'
+cover:
+  image: /images/neopad-update-cover-2026-10-12.png
+  relative: false
+  hidden: false
 summary: 'NeoPad 新增金融计算器与项目笔记：债券收益、回购、贷款、XIRR 随手算，计算依据可直接进笔记；Agent 接入升级为 neopad-cli。'
 ---
 

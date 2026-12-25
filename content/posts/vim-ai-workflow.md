@@ -1,6 +1,9 @@
 ---
 title: '当 AI Agent 替你写代码，Vim 成了什么？'
-cover: /images/vim-ai-workflow-cover.jpg
+cover:
+  image: /images/vim-ai-workflow-cover.jpg
+  relative: false
+  hidden: false
 date: 2026-07-10T12:00:00+08:00
 tags: [AI, Vim, 工作流]
 categories: [技术]
