@@ -25,7 +25,7 @@ enableEmoji = true
 
   [params.homeInfoParams]
     Title = '你好，我是傲来说 👋'
-    Content = '在金融圈摸爬滚打，用 AI 搭自己的小世界，记点实操与见闻。'
+    Content = '在金融圈摸爬滚打，用 AI 把想法变成现实，记录当下，聊点有趣的事！'
 
   [[params.socialIcons]]
     name = 'github'
